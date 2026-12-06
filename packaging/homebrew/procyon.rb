@@ -5,7 +5,7 @@ cask "procyon" do
   url "https://github.com/Bitfaring/Procyon/releases/download/v#{version}/Procyon-#{version}.dmg"
   name "Procyon"
   desc "Lightweight task manager"
-  homepage "https://github.com/Bitfaring/Procyon"
+  homepage "https://bitfaring.com/products/procyon/"
 
   livecheck do
     url :url

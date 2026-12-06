@@ -1,6 +1,6 @@
 # Procyon: Cross-platform task manager spec
 
-Oct 1, 2026 · @Manh Pham Van
+Oct 1, 2026 · Bitfaring
 
 ## Product overview
 

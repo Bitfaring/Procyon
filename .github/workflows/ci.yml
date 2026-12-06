@@ -5,7 +5,6 @@ name: CI
 #   <OS> · Performance (K/N)    the spec's performance targets, the screens split across the matrix's
 #                               runners (scripts/bench-*.py --shard K/N); each builds the release app itself, so
 #                               none waits for another. Shard 1 also measures startup, size and accuracy.
-# Linux has no performance job yet (no bench-linux.py).
 
 on:
   push:
