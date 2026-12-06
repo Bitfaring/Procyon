@@ -41,7 +41,7 @@ if command -v dpkg-deb >/dev/null; then
 Package: procyon
 Version: $deb_version
 Architecture: $deb_arch
-Maintainer: Manh Pham <manhpham90vn@icloud.com>
+Maintainer: Bitfaring <hello@bitfaring.com>
 Installed-Size: $(du -sk --exclude=DEBIAN "$root" | cut -f1)
 Depends: $depends
 Recommends: systemd
